@@ -36,11 +36,20 @@ Landing page design (sample),1,15000
 Virtual assistance hours (sample),10,800
 ```
 
+## ✅ Tests
+
+```bash
+python3 -m unittest test_invoice_generator -v
+```
+
+11 tests cover CSV loading/validation, totals with and without tax, money
+formatting, and text/HTML rendering (including HTML escaping).
+
 ## 👨‍💻 Work With Me
 
 **Muhammad Ahtisham Irfan** — Front-End Developer & Virtual Assistant, Okara, Pakistan
 
-- 💼 LinkedIn: https://www.linkedin.com/in/muhammad-ahtisham-irfan/
+- 💼 LinkedIn: https://www.linkedin.com/in/ahtisham-irfan/
 - 🟢 Fiverr: https://www.fiverr.com/ahtisham_irfan
 - 💬 WhatsApp: https://wa.me/923079783046
 - 📧 Email: ahtishamsoftwaredeveloper@gmail.com
